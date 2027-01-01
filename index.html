@@ -1,0 +1,122 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff4ef">
+  <meta name="description" content="A little New Year surprise for Ishita.">
+  <title>For Ishita · A New Year Surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="java.js" defer></script>
+</head>
+<body>
+  <audio id="background-song" src="assets/song.mp3" preload="auto"></audio>
+  <main class="gift-page">
+    <div class="ambient ambient-left" aria-hidden="true"></div>
+    <div class="ambient ambient-right" aria-hidden="true"></div>
+    <div class="floating-hearts" aria-hidden="true"><span>♡</span><span>✧</span><span>♥</span><span>♡</span><span>✦</span><span>♥</span></div>
+
+    <header class="topbar">
+      <a class="brand" href="#start" id="brand">a little something <span>✳</span></a>
+      <div class="top-meta"><span class="chapter" id="chapter">A LITTLE NEW YEAR SURPRISE</span><span class="progress" id="progress" aria-live="polite">01 <i>/</i> 08</span></div>
+    </header>
+
+    <section class="surprise" aria-live="polite" aria-atomic="false">
+      <article class="screen opening-screen" id="screen-opening">
+        <div class="mini-lily" aria-hidden="true">✿</div>
+        <p class="eyebrow">a small note for the new year</p>
+        <h1>For <em>Ishita</em></h1>
+        <p class="subtitle">A little New Year surprise for you.</p>
+        <button class="action-button" id="start-surprise" data-next type="button">Open your New Year surprise <span aria-hidden="true">↗</span></button>
+        <p class="hint">a few little things, just for you</p>
+      </article>
+
+      <article class="screen lily-screen" id="screen-lily" hidden>
+        <div class="lily-art" aria-hidden="true">
+          <svg viewBox="0 0 180 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path class="lily-stem" d="M88 205C94 163 94 129 90 98"/><path class="lily-leaf" d="M91 160C62 136 38 143 30 151C47 170 70 176 91 160Z"/><path class="lily-leaf" d="M92 179C116 154 139 157 151 164C139 185 115 194 92 179Z"/>
+            <path class="lily-petal" d="M89 106C66 94 48 68 62 42C82 47 91 71 91 94C91 66 105 35 129 34C141 63 121 91 96 105"/><path class="lily-petal" d="M86 104C58 101 31 86 35 61C58 56 79 76 91 96C77 73 72 43 91 27C115 41 112 73 96 100"/><path class="lily-petal" d="M94 105C116 88 145 84 157 104C142 124 116 124 96 112C120 127 136 151 124 173C96 163 88 136 91 111"/><path class="lily-petal" d="M88 105C67 118 50 143 62 163C86 156 95 132 93 111C99 138 118 158 140 150C141 122 119 105 96 103"/>
+            <path class="lily-stem" d="M91 102L83 79M92 102L100 78M91 102L91 75"/><circle class="lily-center" cx="91" cy="104" r="3"/><circle class="lily-center" cx="82" cy="77" r="2"/><circle class="lily-center" cx="101" cy="76" r="2"/><circle class="lily-center" cx="91" cy="73" r="2"/>
+          </svg><span>✧</span>
+        </div>
+        <p class="eyebrow">a little thought</p>
+        <h1>A softer kind of <em>bright</em></h1>
+        <p class="subtitle">Some things make a room feel softer just by being there. Lilies do that.</p>
+        <button class="action-button" data-next type="button">One more little thing <span aria-hidden="true">♡</span></button>
+      </article>
+
+      <article class="screen" id="screen-compliment" hidden>
+        <p class="eyebrow">one honest compliment</p>
+        <h1>A little <em>lovely</em></h1>
+        <p class="subtitle">I think you’re cute—and I especially like your moles. Just wanted to say that, simply and sincerely.</p>
+        <p class="little-line">A small compliment, with no pressure attached.</p>
+        <button class="action-button" data-next type="button">I have something for you <span aria-hidden="true">🎁</span></button>
+      </article>
+
+      <article class="screen gift-screen" id="screen-gift" hidden>
+        <p class="eyebrow">wrapped up with care</p>
+        <h1>Two little surprises <em>for you</em></h1>
+        <p class="subtitle">A little surprise, just for you. <span aria-hidden="true">❤️</span></p>
+        <button class="gift-trigger" id="gift-trigger" type="button" aria-label="Open your gift">
+          <span class="gift-box" id="gift-box" aria-hidden="true"><span class="box-shadow"></span><span class="box-base"></span><span class="box-lid"></span><span class="box-ribbon-vertical"></span><span class="box-ribbon-horizontal"></span><span class="bow bow-left"></span><span class="bow bow-right"></span><span class="bow-knot"></span></span>
+          <span class="gift-button">Open your gift <span aria-hidden="true">🎀</span></span>
+        </button>
+        <p class="hint">tap the little gift to begin</p>
+      </article>
+
+      <article class="screen photo-screen" id="screen-first" hidden>
+        <p class="eyebrow">surprise number one</p>
+        <h1>A little <em>hello</em> from me</h1>
+        <div class="photo-wrap first-photo-wrap">
+          <span class="photo-heart heart-one" aria-hidden="true">♡</span><span class="photo-heart heart-two" aria-hidden="true">♥</span><span class="photo-heart heart-three" aria-hidden="true">✧</span>
+          <figure class="photo-card"><img src="assets/surprise-one.jpeg" alt="A personal photo shared as the first surprise" fetchpriority="high"><figcaption>little moments, kept close</figcaption></figure>
+        </div>
+        <p class="caption">I don't have many pictures of us... these are the only ones I could find. Hahaha! Cute, na? Hehe 🤭❤️</p>
+        <button class="action-button" data-next type="button">There's one more <span aria-hidden="true">♡</span></button>
+      </article>
+
+      <article class="screen envelope-screen" id="screen-envelope" hidden>
+        <p class="eyebrow">and now, a tiny secret</p>
+        <h1>Another little <em>surprise</em></h1>
+        <p class="subtitle envelope-copy">cute hena hehe😂</p>
+        <button class="envelope-trigger" id="envelope-trigger" type="button" aria-label="Open the next surprise">
+          <span class="envelope" id="envelope" aria-hidden="true"><span class="envelope-letter"></span><span class="envelope-back"></span><span class="envelope-flap"></span><span class="envelope-front"></span><span class="seal">♥</span></span>
+          <span class="action-button">Open the next surprise <span aria-hidden="true">💌</span></span>
+        </button>
+        <p class="hint">there's something tucked inside</p>
+      </article>
+
+      <article class="screen photo-screen second-photo-screen" id="screen-second" hidden>
+        <p class="eyebrow">surprise number two</p>
+        <h1>One more <em>for you</em></h1>
+        <div class="photo-wrap second-photo-wrap">
+          <span class="photo-heart heart-one" aria-hidden="true">✧</span><span class="photo-heart heart-two" aria-hidden="true">♡</span><span class="photo-heart heart-three" aria-hidden="true">♥</span>
+          <figure class="photo-card"><img id="second-photo" data-src="assets/surprise-two.jpeg" alt="A personal photo shared as the second surprise" loading="lazy"><figcaption>another little keepsake</figcaption></figure>
+        </div>
+        <p class="caption">A second little surprise, just because. ❤️</p>
+        <button class="action-button" data-next type="button">One last thing <span aria-hidden="true">✧</span></button>
+      </article>
+
+      <article class="screen final-screen" id="screen-final" hidden>
+        <div class="final-heart" aria-hidden="true">♡</div>
+        <p class="eyebrow">a wish for the year ahead</p>
+        <h1>Happy New Year, <em>Ishita</em> ✨</h1>
+        <div class="final-copy">
+          <p>We only started talking last month, but I'm really glad we did. It's nice how a random conversation can turn into something you genuinely look forward to.</p>
+          <p>I hope this year brings you lots of happiness, new experiences, and everything you've been working towards. I hope you get closer to your dreams, find reasons to smile even on difficult days, and make memories that you'll look back on fondly.</p>
+          <p>I also hope we keep talking, get to know each other better, share more laughs, and create some beautiful memories along the way.</p>
+          <p>Keep being the lovely, independent person you are. Don't ever lose that part of yourself. ❤️</p>
+        </div>
+        <button class="action-button restart-button" id="restart" type="button">Unwrap them again <span aria-hidden="true">↻</span></button>
+      </article>
+    </section>
+
+    <footer class="footer"><span>MADE WITH A LITTLE EXTRA CARE</span><span class="footer-sparkle" aria-hidden="true">✦</span><span>NEW YEAR · 2027</span></footer>
+  </main>
+</body>
+</html>
+
+
